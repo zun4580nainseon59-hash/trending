@@ -9,7 +9,7 @@
    "lang": "TypeScript",
    "today": 3193,
    "since": "daily",
-   "stars": 107472,
+   "stars": 107505,
    "license": "Apache-2.0",
    "created": "2026-03-10",
    "topics": [
@@ -34,11 +34,11 @@
     "video-editor",
     "video-generation"
    ],
-   "ko": "HTML을 써서 MP4 영상을 만드는 오픈소스 AI 영상 편집기.",
-   "why": "쇼츠·모션그래픽을 코드로 만드는 파이프라인에 바로 쓸 수 있다.",
+   "ko": "HTML로 영상을 쓰고 MP4로 렌더링하는 오픈소스 AI 영상 편집기",
+   "why": "쇼츠·모션그래픽을 HTML로 만들고 Claude Code로 자동 제작하는 데 바로 쓸 수 있다",
    "tags": [
-    "영상",
-    "AI 영상"
+    "영상제작",
+    "AI영상"
    ],
    "fit": 3
   },
@@ -49,7 +49,7 @@
    "lang": "JavaScript",
    "today": 968,
    "since": "daily",
-   "stars": 41450,
+   "stars": 41461,
    "license": "",
    "created": "2026-02-23",
    "topics": [
@@ -74,11 +74,11 @@
     "skills",
     "zed-extension"
    ],
-   "ko": "도구 출력이 코딩 에이전트의 문맥창을 차지하지 않게 막아 주는 로컬 플러그인.",
-   "why": "긴 명령 출력으로 Claude 문맥이 차는 문제를 줄이는 데 바로 쓸 수 있다.",
+   "ko": "도구 출력을 로컬 DB로 빼서 코딩 에이전트의 문맥 사용량을 줄이는 플러그인",
+   "why": "Claude Code 긴 작업에서 문맥이 차는 문제를 줄이는 데 바로 쓸 수 있다",
    "tags": [
-    "플러그인",
-    "문맥"
+    "문맥관리",
+    "플러그인"
    ],
    "fit": 3
   },
@@ -89,15 +89,15 @@
    "lang": "Shell",
    "today": 953,
    "since": "daily",
-   "stars": 348771,
+   "stars": 348784,
    "license": "MIT",
    "created": "2026-02-03",
    "topics": [],
-   "ko": "실무 개발자용 에이전트 스킬 모음. 저자의 개인 설정에서 공개.",
-   "why": "Claude Code 스킬을 만들 때 구성 예시로 참고할 수 있다.",
+   "ko": "실무 엔지니어용 에이전트 스킬 모음, 작성자의 개인 설정에서 가져옴",
+   "why": "Claude Code 스킬 설계 방식을 참고하거나 골라 쓸 수 있다",
    "tags": [
     "스킬",
-    "개발"
+    "코딩에이전트"
    ],
    "fit": 3
   },
@@ -108,7 +108,7 @@
    "lang": "Python",
    "today": 726,
    "since": "daily",
-   "stars": 128647,
+   "stars": 128650,
    "license": "AGPL-3.0",
    "created": "2026-04-09",
    "topics": [
@@ -132,11 +132,11 @@
     "voicestudio",
     "workflow"
    ],
-   "ko": "음성 복제·더빙·받아쓰기를 로컬에서 하는 오픈소스 음성 스튜디오.",
-   "why": "쇼츠 더빙과 TTS를 외부 서비스 없이 만들 때 바로 쓸 수 있다.",
+   "ko": "음성 복제·더빙·받아쓰기를 로컬에서 하는 오픈소스 음성 스튜디오",
+   "why": "영상 더빙과 TTS를 외부 서비스 없이 로컬에서 만들 때 쓸 수 있다",
    "tags": [
     "TTS",
-    "음성"
+    "더빙"
    ],
    "fit": 3
   },
@@ -147,7 +147,7 @@
    "lang": "Python",
    "today": 672,
    "since": "daily",
-   "stars": 273244,
+   "stars": 273257,
    "license": "",
    "created": "2025-07-22",
    "topics": [
@@ -165,11 +165,11 @@
     "nous-research",
     "openai"
    ],
-   "ko": "사용할수록 학습하고 기억이 쌓이는 자가개선형 AI 에이전트.",
-   "why": "에이전트 기억·자가개선 구조를 Claude 작업 흐름에 참고할 수 있다.",
+   "ko": "사용할수록 기억과 기능이 쌓이는 자가 성장형 AI 에이전트",
+   "why": "에이전트 기억·자가개선 구조를 참고하거나 Claude Code와 비교할 때 쓸 수 있다",
    "tags": [
     "에이전트",
-    "기억"
+    "자가개선"
    ],
    "fit": 3
   },
@@ -180,7 +180,7 @@
    "lang": "Shell",
    "today": 588,
    "since": "daily",
-   "stars": 338810,
+   "stars": 338817,
    "license": "MIT",
    "created": "2025-10-09",
    "topics": [
@@ -193,8 +193,8 @@
     "subagent-driven-development",
     "superpowers"
    ],
-   "ko": "에이전트가 계획·검토·하위 작업을 따르도록 돕는 스킬 모음과 개발 방법론.",
-   "why": "Claude Code 스킬 구성과 서브에이전트 작업 방식을 참고할 수 있다.",
+   "ko": "AI 에이전트가 기획·구현을 체계적으로 하도록 돕는 스킬 모음",
+   "why": "Claude Code 스킬과 서브에이전트 개발 절차를 설계할 때 참고할 만하다",
    "tags": [
     "스킬",
     "에이전트"
@@ -208,12 +208,12 @@
    "lang": "Python",
    "today": 460,
    "since": "daily",
-   "stars": 30307,
+   "stars": 30310,
    "license": "",
    "created": "2025-11-25",
    "topics": [],
-   "ko": "코덱스용 스킬 카탈로그.",
-   "why": "스킬 작성 방식과 구성 예시를 비교할 때 참고할 수 있다.",
+   "ko": "Codex에서 쓰는 스킬 카탈로그",
+   "why": "Codex 스킬 작성과 설치 방식을 참고할 수 있다",
    "tags": [
     "스킬",
     "Codex"
@@ -227,7 +227,7 @@
    "lang": "TypeScript",
    "today": 77,
    "since": "daily",
-   "stars": 21169,
+   "stars": 21170,
    "license": "MIT",
    "created": "2022-08-03",
    "topics": [
@@ -235,11 +235,11 @@
     "presentation",
     "visualization"
    ],
-   "ko": "코드로 애니메이션 영상과 설명 장면을 만드는 도구.",
-   "why": "설명 영상이나 쇼츠 모션을 코드로 만들 때 바로 쓸 수 있다.",
+   "ko": "코드로 애니메이션과 설명 영상을 만드는 TypeScript 도구",
+   "why": "코드로 설명 영상과 모션그래픽을 자동 생성하는 데 바로 쓸 수 있다",
    "tags": [
-    "영상",
-    "애니메이션"
+    "모션그래픽",
+    "영상제작"
    ],
    "fit": 3
   },
@@ -250,7 +250,7 @@
    "lang": "Python",
    "today": 70,
    "since": "daily",
-   "stars": 49978,
+   "stars": 49980,
    "license": "Apache-2.0",
    "created": "2025-11-20",
    "topics": [
@@ -258,11 +258,11 @@
     "mcp",
     "skills"
    ],
-   "ko": "앤트로픽이 관리하는 공식 클로드 코드 플러그인 목록.",
-   "why": "공식 플러그인 구조와 좋은 예시를 찾아볼 때 바로 쓸 수 있다.",
+   "ko": "Anthropic이 관리하는 공식 Claude Code 플러그인 목록",
+   "why": "Claude Code 플러그인과 MCP 연결을 고를 때 기준이 된다",
    "tags": [
     "플러그인",
-    "Claude"
+    "공식"
    ],
    "fit": 3
   },
@@ -284,11 +284,11 @@
     "renderer",
     "threejs"
    ],
-   "ko": "리액트 코드로 three.js 3D 장면을 그리는 렌더러.",
-   "why": "웹에서 3D 장면이나 게임 화면을 만들 때 바로 쓸 수 있다.",
+   "ko": "React로 Three.js 3D 장면을 만드는 렌더러",
+   "why": "웹에서 3D 게임이나 인터랙티브 장면을 만들 때 바로 쓸 수 있다",
    "tags": [
-    "3D",
-    "웹 그래픽"
+    "3D웹",
+    "three.js"
    ],
    "fit": 3
   },
@@ -315,11 +315,11 @@
     "mcp-server",
     "programming"
    ],
-   "ko": "코드를 의미 단위로 찾고 고치게 해 주는 에이전트용 MCP 코딩 도구.",
-   "why": "Claude 코딩 작업에서 파일 검색·편집을 정확하게 해 줄 수 있다.",
+   "ko": "코드를 의미 단위로 찾고 고치는 코딩 에이전트용 MCP 도구",
+   "why": "Claude Code가 큰 코드베이스를 정확히 편집하게 돕는 MCP로 쓸 수 있다",
    "tags": [
     "MCP",
-    "코딩"
+    "코딩에이전트"
    ],
    "fit": 3
   },
@@ -330,7 +330,7 @@
    "lang": "TypeScript",
    "today": 19879,
    "since": "weekly",
-   "stars": 187256,
+   "stars": 187314,
    "license": "MIT",
    "created": "2026-03-17",
    "topics": [
@@ -355,10 +355,10 @@
     "worktrees",
     "yc-backed"
    ],
-   "ko": "여러 AI 코딩 봇을 워크트리 단위로 동시에 굴리는 에이전트 실행 환경.",
-   "why": "이미 쓰는 Orca 워크플로와 직접 관련된다.",
+   "ko": "여러 AI 코딩 봇을 워크트리 단위로 묶어 동시에 돌리는 에이전트 IDE",
+   "why": "Claude Code 여러 개를 병렬로 돌리고 관리하는 데 쓸 수 있다",
    "tags": [
-    "에이전트",
+    "에이전트IDE",
     "오케스트레이션"
    ],
    "fit": 3
@@ -370,7 +370,7 @@
    "lang": "Python",
    "today": 8856,
    "since": "weekly",
-   "stars": 73829,
+   "stars": 73840,
    "license": "MIT",
    "created": "2025-10-30",
    "topics": [
@@ -379,11 +379,11 @@
     "ai-memory",
     "memory"
    ],
-   "ko": "에이전트가 경험을 기억하고 학습하는 메모리 시스템.",
-   "why": "에이전트 기억 구조를 설계할 때 참고할 수 있다.",
+   "ko": "에이전트가 경험에서 배우는 장기 기억 시스템",
+   "why": "Claude 에이전트의 장기 기억과 자가개선 구조를 붙일 때 참고할 만하다",
    "tags": [
-    "에이전트",
-    "기억"
+    "에이전트기억",
+    "자가개선"
    ],
    "fit": 3
   },
@@ -394,15 +394,15 @@
    "lang": "Rust",
    "today": 7804,
    "since": "weekly",
-   "stars": 20766,
+   "stars": 20774,
    "license": "Apache-2.0",
    "created": "2026-06-12",
    "topics": [],
-   "ko": "모델을 GPU·RAM·SSD에 나눠 올려 일반 PC에서도 돌리는 추론 엔진.",
-   "why": "RX 7900 XTX 24GB에서 큰 로컬 모델을 돌리는 데 직접 쓸 수 있다.",
+   "ko": "GPU·RAM·SSD에 모델을 나눠 올려 일반 PC에서 돌리는 추론 엔진",
+   "why": "RX 7900 XTX 같은 일반 PC에서 로컬 LLM을 돌리는 방법으로 검토할 만하다",
    "tags": [
-    "로컬 AI",
-    "추론"
+    "로컬AI",
+    "추론엔진"
    ],
    "fit": 3
   },
@@ -413,7 +413,7 @@
    "lang": "JavaScript",
    "today": 6805,
    "since": "weekly",
-   "stars": 214213,
+   "stars": 214222,
    "license": "MIT",
    "created": "2026-06-12",
    "topics": [
@@ -428,11 +428,11 @@
     "prompt-engineering",
     "yagni"
    ],
-   "ko": "에이전트가 불필요한 코드를 쓰지 않도록 유도하는 클로드 코드 플러그인.",
-   "why": "코드 과잉 생성을 줄이는 규칙으로 Claude 작업에 바로 붙일 수 있다.",
+   "ko": "AI 에이전트가 불필요한 코드를 덜 쓰게 만드는 Claude Code 플러그인",
+   "why": "Claude Code가 과하게 코드를 쓰는 습관을 줄이는 규칙으로 바로 적용할 수 있다",
    "tags": [
-    "스킬",
-    "코드 품질"
+    "코딩에이전트",
+    "플러그인"
    ],
    "fit": 3
   },
@@ -443,7 +443,7 @@
    "lang": "JavaScript",
    "today": 4680,
    "since": "weekly",
-   "stars": 111160,
+   "stars": 111167,
    "license": "Apache-2.0",
    "created": "2026-04-15",
    "topics": [
@@ -468,11 +468,11 @@
     "system-design",
     "visualization"
    ],
-   "ko": "아이디어나 코드베이스를 인터랙티브 다이어그램이나 한 장짜리 설명 페이지로 만드는 스킬.",
-   "why": "구조 설명 페이지나 아키텍처 도식을 만들 때 쓸 수 있다.",
+   "ko": "코드나 계획을 다이어그램이나 한 페이지 설명으로 바꾸는 에이전트 스킬",
+   "why": "Claude Code 작업 결과를 구조도나 설명 페이지로 만드는 데 쓸 수 있다",
    "tags": [
-    "스킬",
-    "다이어그램"
+    "다이어그램",
+    "스킬"
    ],
    "fit": 3
   },
@@ -483,7 +483,7 @@
    "lang": "TypeScript",
    "today": 3996,
    "since": "weekly",
-   "stars": 9462,
+   "stars": 9466,
    "license": "AGPL-3.0",
    "created": "2026-03-24",
    "topics": [
@@ -508,11 +508,11 @@
     "video-generation",
     "windows"
    ],
-   "ko": "채팅·이미지·영상 생성과 코딩 에이전트를 한 앱에 묶은 로컬 AI 스튜디오.",
-   "why": "로컬 이미지·영상 모델과 코딩 에이전트를 한 곳에서 시험해 볼 수 있다.",
+   "ko": "채팅·이미지·영상 생성과 코딩 에이전트를 한 앱에 담은 로컬 AI 스튜디오",
+   "why": "로컬 이미지·영상 생성과 코딩 에이전트를 PC에서 한 앱으로 써 볼 수 있다",
    "tags": [
-    "로컬 AI",
-    "이미지 생성"
+    "로컬AI",
+    "데스크톱앱"
    ],
    "fit": 3
   },
@@ -523,15 +523,15 @@
    "lang": "Python",
    "today": 3050,
    "since": "weekly",
-   "stars": 12846,
+   "stars": 12848,
    "license": "MIT",
    "created": "2026-07-18",
    "topics": [],
-   "ko": "폴더 구조를 에이전트 작업 구조로 설계해 주는 스킬.",
-   "why": "지식창고나 프로젝트 폴더를 에이전트가 읽기 좋게 짤 때 바로 쓸 수 있다.",
+   "ko": "업무나 지식을 폴더 구조로 설계해 에이전트 작업공간을 만드는 스킬",
+   "why": "폴더 구조로 에이전트 작업 흐름을 짜는 방식을 설계할 때 쓸 수 있다",
    "tags": [
-    "스킬",
-    "폴더 설계"
+    "에이전트설계",
+    "스킬"
    ],
    "fit": 3
   },
@@ -542,7 +542,7 @@
    "lang": "Python",
    "today": 1846,
    "since": "weekly",
-   "stars": 84281,
+   "stars": 84284,
    "license": "Apache-2.0",
    "created": "2023-11-29",
    "topics": [
@@ -567,11 +567,11 @@
     "ui",
     "unsloth"
    ],
-   "ko": "LLM과 이미지 모델을 로컬에서 실행·미세조정하는 웹 UI.",
-   "why": "로컬 파인튜닝을 설치해 쓸 때 바로 연결된다.",
+   "ko": "로컬에서 LLM과 이미지 모델을 빠르게 돌리고 파인튜닝하는 UI",
+   "why": "로컬 모델 파인튜닝과 실행을 직접 시도할 때 쓸 수 있다",
    "tags": [
     "파인튜닝",
-    "로컬 AI"
+    "로컬AI"
    ],
    "fit": 3
   },
@@ -582,7 +582,7 @@
    "lang": "Rust",
    "today": 1216,
    "since": "daily",
-   "stars": 14319,
+   "stars": 14332,
    "license": "",
    "created": "2026-10-03",
    "topics": [
@@ -597,11 +597,11 @@
     "vulkan",
     "wgpu"
    ],
-   "ko": "마인크래프트 26.3 버전을 러스트로 새로 구현한 게임 엔진.",
-   "why": "게임 엔진 구현 방식을 보는 참고용으로 볼 만하다.",
+   "ko": "마인크래프트 26.3 버전을 Rust와 Vulkan으로 새로 구현한 게임 엔진",
+   "why": "Rust 기반 게임 엔진 구조를 공부하는 참고 자료로 볼 만하다",
    "tags": [
-    "게임",
-    "엔진"
+    "게임엔진",
+    "Rust"
    ],
    "fit": 2
   },
@@ -612,15 +612,15 @@
    "lang": "Python",
    "today": 651,
    "since": "daily",
-   "stars": 80526,
+   "stars": 80531,
    "license": "",
    "created": "2026-01-28",
    "topics": [],
-   "ko": "여러 코딩 도구를 무료 토큰으로 쓰게 해 주는 중계 도구.",
-   "why": "무료 모델 우회 방식이라 약관 위험이 있어 쓰기 전에 확인이 필요하다.",
+   "ko": "Claude Code 등 여러 AI 코딩 도구를 무료 모델로 쓰게 해 주는 프록시",
+   "why": "Claude Code 비용을 줄이는 방법으로 볼 수 있지만 약관 문제는 따로 확인이 필요하다",
    "tags": [
-    "중계",
-    "Claude"
+    "코딩에이전트",
+    "무료사용"
    ],
    "fit": 2
   },
@@ -631,15 +631,15 @@
    "lang": "TypeScript",
    "today": 594,
    "since": "daily",
-   "stars": 25443,
+   "stars": 25446,
    "license": "",
    "created": "2026-01-23",
    "topics": [],
-   "ko": "커서 플러그인 규격과 공식 플러그인 모음.",
-   "why": "플러그인 규격을 Claude 플러그인과 비교할 때 볼 만하다.",
+   "ko": "Cursor 플러그인 규격과 공식 플러그인 모음",
+   "why": "플러그인 규격을 비교 참고할 때만 쓸 수 있다",
    "tags": [
     "플러그인",
-    "규격"
+    "에디터"
    ],
    "fit": 2
   },
@@ -650,7 +650,7 @@
    "lang": "Python",
    "today": 274,
    "since": "daily",
-   "stars": 202191,
+   "stars": 202199,
    "license": "MIT",
    "created": "2024-11-13",
    "topics": [
@@ -662,11 +662,11 @@
     "openai",
     "pdf"
    ],
-   "ko": "워드·파워포인트·PDF 등을 마크다운으로 바꾸는 파이썬 도구.",
-   "why": "문서 자료를 AI가 읽기 좋은 텍스트로 바꿀 때 쓸 수 있다.",
+   "ko": "오피스 문서와 PDF를 마크다운으로 바꾸는 파이썬 도구",
+   "why": "문서를 AI가 읽기 쉬운 형태로 바꾸는 전처리 단계에 쓸 수 있다",
    "tags": [
-    "문서 변환",
-    "자동화"
+    "문서변환",
+    "파이썬"
    ],
    "fit": 2
   },
@@ -677,7 +677,7 @@
    "lang": "TypeScript",
    "today": 265,
    "since": "daily",
-   "stars": 122263,
+   "stars": 122269,
    "license": "MIT",
    "created": "2026-03-02",
    "topics": [
@@ -702,11 +702,11 @@
     "project-management",
     "workflow-automation"
    ],
-   "ko": "여러 AI 에이전트의 업무를 관리하는 오픈소스 앱.",
-   "why": "에이전트 운영과 업무 흐름을 설계할 때 참고할 수 있다.",
+   "ko": "여러 AI 에이전트의 업무와 작업 흐름을 관리하는 오픈소스 앱",
+   "why": "에이전트 여러 개를 프로젝트 단위로 관리하는 방식을 참고할 수 있다",
    "tags": [
-    "에이전트",
-    "업무 관리"
+    "에이전트관리",
+    "워크플로"
    ],
    "fit": 2
   },
@@ -721,8 +721,8 @@
    "license": "Apache-2.0",
    "created": "2026-09-22",
    "topics": [],
-   "ko": "현장 엔지니어링용으로 만든 교체 가능한 AI 에이전트 하네스.",
-   "why": "에이전트 하네스 설계를 비교할 때 참고할 수 있다.",
+   "ko": "현장 엔지니어링용으로 바꿔 끼울 수 있는 에이전트 하네스",
+   "why": "현장 배포형 에이전트 구조를 설계할 때 참고할 만하다",
    "tags": [
     "에이전트",
     "하네스"
@@ -736,7 +736,7 @@
    "lang": "TypeScript",
    "today": 143,
    "since": "daily",
-   "stars": 396283,
+   "stars": 396284,
    "license": "MIT",
    "created": "2025-11-24",
    "topics": [
@@ -748,10 +748,10 @@
     "own-your-data",
     "personal"
    ],
-   "ko": "여러 메신저와 기기에서 돌아가는 개인용 AI 비서.",
-   "why": "개인 비서와 메신저 연동 구조를 참고할 수 있다.",
+   "ko": "여러 기기와 채널에서 일을 실행해 주는 개인 AI 비서",
+   "why": "개인 비서 구조와 에이전트 자동화 아이디어를 참고할 수 있다",
    "tags": [
-    "개인 비서",
+    "개인비서",
     "에이전트"
    ],
    "fit": 2
@@ -774,8 +774,8 @@
     "reactanimations",
     "spring"
    ],
-   "ko": "리액트와 자바스크립트에서 쓰는 애니메이션 라이브러리.",
-   "why": "웹 UI 움직임을 만들 때 쓸 수 있다.",
+   "ko": "React와 자바스크립트용 애니메이션 라이브러리",
+   "why": "웹 UI의 움직임과 전환 효과를 만들 때 쓸 수 있다",
    "tags": [
     "애니메이션",
     "UI"
@@ -789,47 +789,15 @@
    "lang": "JavaScript",
    "today": 106,
    "since": "daily",
-   "stars": 9398,
+   "stars": 9401,
    "license": "",
    "created": "2026-03-04",
    "topics": [],
-   "ko": "OpenAI 플러그인 저장소.",
-   "why": "Codex 플러그인 구조를 보고 Claude 플러그인과 비교할 때 참고할 만하다.",
+   "ko": "OpenAI 플러그인 모음 저장소, 설명이 없어 세부 내용은 확인 필요",
+   "why": "Codex용 플러그인 구조를 볼 때 참고할 수 있다",
    "tags": [
     "플러그인",
-    "OpenAI"
-   ],
-   "fit": 2
-  },
-  {
-   "repo": "Anjok07/ultimatevocalremovergui",
-   "url": "https://github.com/Anjok07/ultimatevocalremovergui",
-   "desc": "GUI for a Vocal Remover that uses Deep Neural Networks.",
-   "lang": "Python",
-   "today": 105,
-   "since": "daily",
-   "stars": 28012,
-   "license": "",
-   "created": "2020-07-20",
-   "topics": [
-    "audio",
-    "instrumental",
-    "karaoke",
-    "kareokee",
-    "music",
-    "pytorch",
-    "separation",
-    "source",
-    "spectrogram",
-    "vocal",
-    "vocal-remover",
-    "vocals"
-   ],
-   "ko": "딥러닝으로 노래에서 보컬과 반주를 분리하는 GUI 도구.",
-   "why": "음악 영상이나 쇼츠용 반주 추출에 쓸 수 있다.",
-   "tags": [
-    "음원 분리",
-    "오디오"
+    "Codex"
    ],
    "fit": 2
   },
@@ -857,11 +825,11 @@
     "retrieval-augmented-generation",
     "vector-database"
    ],
-   "ko": "벡터 없이 문서 목차를 보고 추론하며 찾는 검색 방식.",
-   "why": "긴 문서를 에이전트가 찾아 읽는 지식 관리에 참고할 수 있다.",
+   "ko": "벡터 없이 문서 목차를 추론으로 따라가 찾는 RAG 인덱스",
+   "why": "긴 문서를 에이전트가 읽을 때 검색 방식의 대안으로 참고할 만하다",
    "tags": [
-    "검색",
-    "문서"
+    "RAG",
+    "문서검색"
    ],
    "fit": 2
   },
@@ -889,8 +857,8 @@
     "shape",
     "whiteboard"
    ],
-   "ko": "캔버스 위에 도형과 드래그·변형을 다루는 그래픽 프레임워크.",
-   "why": "디자인 편집기나 화이트보드 화면을 만들 때 쓸 수 있다.",
+   "ko": "캔버스에서 도형과 드래그·변형을 다루는 디자인 편집기용 자바스크립트 프레임워크",
+   "why": "간단한 디자인 편집기나 화이트보드 화면을 만들 때 쓸 수 있다",
    "tags": [
     "캔버스",
     "그래픽"
@@ -904,7 +872,7 @@
    "lang": "Python",
    "today": 23,
    "since": "daily",
-   "stars": 10507,
+   "stars": 10509,
    "license": "MIT",
    "created": "2024-03-19",
    "topics": [
@@ -928,11 +896,11 @@
     "regulated-industries",
     "self-hosted"
    ],
-   "ko": "여러 AI 에이전트 팀을 만들고 메신저나 예약 실행으로 돌리는 파이썬 프레임워크.",
-   "why": "에이전트 팀 자동화를 설계할 때 비교 대상으로 볼 만하다.",
+   "ko": "여러 AI 에이전트 팀을 만들어 메신저나 오프라인에서 돌리는 파이썬 프레임워크",
+   "why": "에이전트 팀을 자동화에 붙이고 싶을 때 후보로 볼 수 있다",
    "tags": [
-    "에이전트",
-    "프레임워크"
+    "에이전트프레임워크",
+    "자동화"
    ],
    "fit": 2
   },
@@ -943,15 +911,15 @@
    "lang": "C++",
    "today": 6857,
    "since": "weekly",
-   "stars": 64475,
+   "stars": 64485,
    "license": "MIT",
    "created": "2026-09-24",
    "topics": [],
-   "ko": "일반 PC에서 큰 AI 모델을 한 번 클릭으로 설치·실행하는 추론 엔진.",
-   "why": "로컬 대형 모델 실행을 시험할 때 후보가 될 수 있다.",
+   "ko": "일반 PC에서 큰 AI 모델을 한 번에 설치해 돌리는 C++ 추론 엔진",
+   "why": "AMD 포함 일반 PC에서 로컬 LLM을 돌리는 방법으로 비교해 볼 만하다",
    "tags": [
-    "로컬 AI",
-    "추론"
+    "로컬AI",
+    "추론엔진"
    ],
    "fit": 2
   },
@@ -962,15 +930,15 @@
    "lang": "C++",
    "today": 2937,
    "since": "weekly",
-   "stars": 7503,
+   "stars": 7509,
    "license": "MIT",
    "created": "2026-10-06",
    "topics": [],
-   "ko": "엔비디아 블랙웰 GPU에 최적화된 로컬 추론 엔진.",
-   "why": "사용자 GPU는 AMD라 직접 쓰기는 어렵다.",
+   "ko": "NVIDIA Blackwell GPU에 맞춘 로컬 추론 엔진",
+   "why": "사용자 GPU는 AMD라 직접 쓰기는 어렵고 참고 수준이다",
    "tags": [
-    "로컬 AI",
-    "추론"
+    "로컬AI",
+    "추론엔진"
    ],
    "fit": 2
   },
@@ -981,7 +949,7 @@
    "lang": "Python",
    "today": 1685,
    "since": "daily",
-   "stars": 16859,
+   "stars": 16878,
    "license": "Apache-2.0",
    "created": "2025-06-06",
    "topics": [
@@ -998,8 +966,8 @@
     "pentest",
     "pentesting"
    ],
-   "ko": "AI 에이전트가 모의 침투 테스트를 자동으로 수행하는 공격 도구.",
-   "why": "보안 공격 도구라 관심사 밖이고, 에이전트 설계 구조만 참고할 만하다.",
+   "ko": "레드팀용 자율 해킹 에이전트로, 취약점을 찾아 공격을 시험하는 도구",
+   "why": "",
    "tags": [
     "보안",
     "에이전트"
@@ -1013,7 +981,7 @@
    "lang": "TypeScript",
    "today": 489,
    "since": "daily",
-   "stars": 54508,
+   "stars": 54513,
    "license": "AGPL-3.0",
    "created": "2025-09-27",
    "topics": [
@@ -1038,11 +1006,11 @@
     "security-testing",
     "security-tools"
    ],
-   "ko": "웹 앱과 API의 소스를 분석해 실제 공격을 시도하는 AI 모의해킹 도구.",
-   "why": "공격 도구라 관심사 밖이다.",
+   "ko": "웹 앱과 API의 소스를 분석해 실제 공격으로 취약점을 확인하는 AI 침투 테스트 도구",
+   "why": "",
    "tags": [
-    "보안",
-    "모의해킹"
+    "보안테스트",
+    "AI"
    ],
    "fit": 1
   },
@@ -1053,15 +1021,15 @@
    "lang": "Python",
    "today": 246,
    "since": "daily",
-   "stars": 29062,
+   "stars": 29065,
    "license": "Apache-2.0",
    "created": "2026-10-06",
    "topics": [],
-   "ko": "설명이 비어 있어 정확한 용도를 알 수 없는 파이썬 저장소.",
-   "why": "내용을 열어 보기 전까지 판단을 보류한다.",
+   "ko": "구글 리서치의 파이썬 프로젝트, 설명이 없어 정확한 용도는 확인 필요",
+   "why": "",
    "tags": [
-    "미확인",
-    "리서치"
+    "구글리서치",
+    "확인필요"
    ],
    "fit": 1
   },
@@ -1072,7 +1040,7 @@
    "lang": "Python",
    "today": 153,
    "since": "daily",
-   "stars": 9021,
+   "stars": 9022,
    "license": "AGPL-3.0",
    "created": "2026-05-02",
    "topics": [
@@ -1097,11 +1065,43 @@
     "threat-detection",
     "threat-intelligence"
    ],
-   "ko": "AI로 보안 경보를 묶고 분석하는 오픈소스 보안 운영센터.",
-   "why": "방어 쪽 보안 자동화만 참고할 만하다.",
+   "ko": "AI로 보안 경보를 분류하고 조사하는 오픈소스 보안 관제 센터",
+   "why": "",
    "tags": [
-    "보안",
-    "경보 분석"
+    "보안관제",
+    "AI에이전트"
+   ],
+   "fit": 1
+  },
+  {
+   "repo": "Anjok07/ultimatevocalremovergui",
+   "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+   "desc": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+   "lang": "Python",
+   "today": 105,
+   "since": "daily",
+   "stars": 28012,
+   "license": "",
+   "created": "2020-07-20",
+   "topics": [
+    "audio",
+    "instrumental",
+    "karaoke",
+    "kareokee",
+    "music",
+    "pytorch",
+    "separation",
+    "source",
+    "spectrogram",
+    "vocal",
+    "vocal-remover",
+    "vocals"
+   ],
+   "ko": "딥러닝으로 음악에서 보컬과 반주를 분리하는 GUI 도구",
+   "why": "쇼츠용 음원에서 보컬을 빼거나 노래방 반주를 만들 때 쓸 수 있다",
+   "tags": [
+    "음원분리",
+    "오디오"
    ],
    "fit": 1
   },
@@ -1121,11 +1121,11 @@
     "pentesting",
     "python"
    ],
-   "ko": "사용자 이름과 이메일로 소셜 계정을 찾아주는 공개정보 조사 도구.",
-   "why": "보안 조사 도구라 관심사 밖이다.",
+   "ko": "사용자 이름과 이메일로 여러 소셜 계정을 찾아주는 OSINT 도구",
+   "why": "",
    "tags": [
     "OSINT",
-    "보안"
+    "정보수집"
    ],
    "fit": 1
   },
@@ -1140,11 +1140,11 @@
    "license": "",
    "created": "2021-08-21",
    "topics": [],
-   "ko": "여러 카메라와 기기를 묶어 자동화하는 영상 연동 플랫폼.",
-   "why": "집 영상 자동화 용도로만 쓸 만하다.",
+   "ko": "여러 카메라와 기기를 묶어 자동화하는 영상 통합 플랫폼",
+   "why": "",
    "tags": [
-    "영상",
-    "홈 자동화"
+    "홈카메라",
+    "자동화"
    ],
    "fit": 1
   },
@@ -1155,11 +1155,11 @@
    "lang": "TypeScript",
    "today": 5,
    "since": "daily",
-   "stars": 15245,
+   "stars": 15246,
    "license": "MIT",
    "created": "2014-10-09",
    "topics": [],
-   "ko": "웹에서 쓰는 데이터 압축 형식과 구현.",
+   "ko": "웹에서 쓰는 압축 포맷 Brotli의 원본 구현",
    "why": "",
    "tags": [
     "압축",
@@ -1174,7 +1174,7 @@
    "lang": "Python",
    "today": 5036,
    "since": "weekly",
-   "stars": 25155,
+   "stars": 25159,
    "license": "Apache-2.0",
    "created": "2022-12-07",
    "topics": [
@@ -1199,11 +1199,11 @@
     "telegram",
     "wechat"
    ],
-   "ko": "디스코드·텔레그램·카카오 등 메신저에서 AI 에이전트를 돌리는 봇 플랫폼.",
-   "why": "메신저 봇 자동화를 만들 때 참고할 수 있으나 당장 쓸 일은 적다.",
+   "ko": "디스코드·텔레그램·카톡류 등 여러 채팅앱에서 AI 에이전트를 돌리는 봇 플랫폼",
+   "why": "채팅 자동응답 봇을 만들 때 쓸 수 있지만 관심사와는 거리가 있다",
    "tags": [
-    "봇",
-    "메신저"
+    "챗봇",
+    "에이전트"
    ],
    "fit": 1
   },
@@ -1214,7 +1214,7 @@
    "lang": "TypeScript",
    "today": 3337,
    "since": "weekly",
-   "stars": 95097,
+   "stars": 95104,
    "license": "AGPL-3.0",
    "created": "2026-01-08",
    "topics": [
@@ -1232,11 +1232,11 @@
     "palantir",
     "situation"
    ],
-   "ko": "전쟁·해상 요충지·시장 등을 실시간으로 보여주는 국제 정세 대시보드와 MCP 서버.",
+   "ko": "실시간 지정학·분쟁·시장 정보를 모은 대시보드와 MCP 서버",
    "why": "",
    "tags": [
-    "대시보드",
-    "정세"
+    "정보대시보드",
+    "MCP"
    ],
    "fit": 1
   },
@@ -1251,11 +1251,11 @@
    "license": "Apache-2.0",
    "created": "2025-11-07",
    "topics": [],
-   "ko": "세일즈포스가 만든 에이전트 스킬 모음.",
-   "why": "특정 회사 제품용이라 직접 쓸 일은 적다.",
+   "ko": "세일즈포스 앱 개발용 에이전트 스킬 모음",
+   "why": "세일즈포스 업무가 없다면 쓸 일이 거의 없다",
    "tags": [
     "스킬",
-    "세일즈포스"
+    "기업SDK"
    ],
    "fit": 1
   },
@@ -1266,15 +1266,15 @@
    "lang": "TypeScript",
    "today": 2654,
    "since": "daily",
-   "stars": 17994,
+   "stars": 18014,
    "license": "AGPL-3.0",
    "created": "2026-10-11",
    "topics": [],
-   "ko": "성인 이미지·영상·음성·소설을 모아 보는 크로스플랫폼 클라이언트.",
+   "ko": "성인 이미지·영상·소설 등을 한곳에 모아 보는 클라이언트 앱",
    "why": "",
    "tags": [
-    "성인",
-    "미디어"
+    "성인콘텐츠",
+    "미디어앱"
    ],
    "fit": 0
   },
@@ -1285,7 +1285,7 @@
    "lang": "Rust",
    "today": 621,
    "since": "daily",
-   "stars": 2113,
+   "stars": 2120,
    "license": "MIT",
    "created": "2026-10-07",
    "topics": [
@@ -1294,11 +1294,11 @@
     "ms-teams",
     "rust"
    ],
-   "ko": "러스트와 GPUI로 만든 빠른 네이티브 마이크로소프트 팀즈 채팅 클라이언트.",
+   "ko": "Rust로 만든 빠른 네이티브 Microsoft Teams 채팅 앱",
    "why": "",
    "tags": [
-    "채팅",
-    "데스크톱"
+    "메신저",
+    "Rust"
    ],
    "fit": 0
   },
@@ -1309,7 +1309,7 @@
    "lang": "TypeScript",
    "today": 89,
    "since": "daily",
-   "stars": 6093,
+   "stars": 6094,
    "license": "MIT",
    "created": "2020-03-06",
    "topics": [
@@ -1325,11 +1325,11 @@
     "typescript",
     "vue3"
    ],
-   "ko": "온라인 강의 사이트에서 진도와 과제를 자동으로 처리하는 스크립트.",
+   "ko": "온라인 강의 플랫폼의 문제 풀이와 진행을 자동화하는 스크립트",
    "why": "",
    "tags": [
-    "강의",
-    "자동화"
+    "자동화스크립트",
+    "강의"
    ],
    "fit": 0
   },
@@ -1340,15 +1340,15 @@
    "lang": "Python",
    "today": 76,
    "since": "daily",
-   "stars": 49579,
+   "stars": 49589,
    "license": "MIT",
    "created": "2025-07-01",
    "topics": [],
-   "ko": "금융 시장 데이터를 학습한 기반 모델.",
+   "ko": "금융 시장 데이터를 학습한 예측용 기반 모델",
    "why": "",
    "tags": [
-    "금융",
-    "모델"
+    "금융AI",
+    "기반모델"
    ],
    "fit": 0
   },
@@ -1359,7 +1359,7 @@
    "lang": "Rust",
    "today": 1251,
    "since": "weekly",
-   "stars": 4896,
+   "stars": 4901,
    "license": "AGPL-3.0",
    "created": "2026-09-03",
    "topics": [
@@ -1384,11 +1384,11 @@
     "smtp",
     "windows"
    ],
-   "ko": "러스트로 만든 가볍고 빠른 이메일·일정·연락처 클라이언트.",
+   "ko": "Rust와 Slint로 만든 가볍고 빠른 이메일 클라이언트",
    "why": "",
    "tags": [
     "이메일",
-    "데스크톱"
+    "Rust"
    ],
    "fit": 0
   }
